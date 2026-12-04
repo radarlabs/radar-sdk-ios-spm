@@ -16,18 +16,18 @@ let package = Package(
         .target(name: "_RadarStub"),
         .binaryTarget(
             name: "RadarSDK",
-            url: "https://github.com/radarlabs/radar-sdk-ios/releases/download/4.0.0/RadarSDK.xcframework.zip",
-            checksum: "979e70c1253ad2da8743074215fd1639e939d57297a8a1e53e570dfb3c28480d" // RadarSDK checksum
+            url: "https://github.com/radarlabs/radar-sdk-ios/releases/download/4.1.0/RadarSDK.xcframework.zip",
+            checksum: "c69d27cebd0cb2c72d3f0bcdd0fb46c26190bf017598806e59d8557c219dcc06" // RadarSDK checksum
         ),
         .binaryTarget(
             name: "RadarSDKMotion",
-            url: "https://github.com/radarlabs/radar-sdk-ios/releases/download/4.0.0/RadarSDKMotion.xcframework.zip",
-            checksum: "ff40c2344c787c0edf08a1d8201e682fa89f19113170ab976f0069d4e0fca298" // RadarSDKMotion checksum
+            url: "https://github.com/radarlabs/radar-sdk-ios/releases/download/4.1.0/RadarSDKMotion.xcframework.zip",
+            checksum: "fdee41bf99be5b2015237dcebcd32ec88910fa7f8f84f51f50a9e382618c5536" // RadarSDKMotion checksum
         ),
         .binaryTarget(
             name: "RadarSDKIndoors",
-            url: "https://github.com/radarlabs/radar-sdk-ios/releases/download/4.0.0/RadarSDKIndoors.xcframework.zip",
-            checksum: "d1db0e724461530ed5bb9b9e844b617b98139117a6e6de40030aa8f972d9e85a" // RadarSDKIndoors checksum
+            url: "https://github.com/radarlabs/radar-sdk-ios/releases/download/4.1.0/RadarSDKIndoors.xcframework.zip",
+            checksum: "401790f50e206d93dc5aa8b6e0aacbb98007fd91dc7128959ce42c04e17a08ea" // RadarSDKIndoors checksum
         )
     ]
 )
